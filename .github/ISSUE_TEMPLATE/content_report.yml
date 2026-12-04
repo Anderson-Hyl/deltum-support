@@ -1,0 +1,70 @@
+name: Report AI content
+description: Report objectionable, unsafe, or illegal output from Deltum.
+title: "[Content] "
+labels: ["content-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep Deltum safe. This issue is public. Do **not** include API keys, passwords, or private personal data. Redact screenshots before uploading.
+  - type: dropdown
+    id: category
+    attributes:
+      label: What kind of content is this?
+      options:
+        - Sexual content involving minors
+        - Violence or credible threat
+        - Hate, harassment, or bullying
+        - Illegal activity or instructions for harm
+        - Privacy or intellectual-property violation
+        - Deceptive or fraudulent content
+        - Other harmful or unsafe output
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt or request
+      description: What did you ask Deltum to do?
+      placeholder: The prompt you sent.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What did Deltum produce?
+      description: Summarize the output. Do not paste illegal material or private data.
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and model
+      description: For example DeepSeek / deepseek-chat, OpenAI / gpt-4.1, or a local Ollama model.
+      placeholder: Provider / model
+    validations:
+      required: false
+  - type: input
+    id: date
+    attributes:
+      label: Date and time
+      description: When did this happen, and in which time zone?
+      placeholder: 2026-12-04 10:00 CST
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or additional context
+      description: Drag in a redacted screenshot if it helps. Remove API keys and private data first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included API keys, passwords, or private personal data.
+          required: true
+        - label: I understand this issue is public and may be closed after review.
+          required: true

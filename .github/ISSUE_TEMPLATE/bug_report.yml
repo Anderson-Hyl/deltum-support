@@ -1,0 +1,83 @@
+name: Report a bug
+description: Report a crash, rendering problem, permission issue, or provider setup problem.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do **not** include API keys, passwords, or private conversation content. Redact screenshots before uploading.
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: iPhone 17 Pro, iPad Pro 13-inch, MacBook Pro M4
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+      placeholder: iOS 26.1, iPadOS 26.1, macOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: Deltum version
+      description: Found in Settings or TestFlight.
+      placeholder: 1.0 (1)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Launch or crash
+        - Chat or streaming
+        - Generated card or rendering
+        - AI provider setup
+        - App Hub
+        - Live data card (weather, FX, place search)
+        - Device permission
+        - Timer, Live Activity, or alarm
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or logs
+      description: Redact API keys, prompts, and personal data. Drag files here.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included API keys, passwords, or private personal data.
+          required: true

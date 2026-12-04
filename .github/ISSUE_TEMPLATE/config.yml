@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Deltum support and FAQ
+    url: https://anderson-hyl.github.io/deltum-site/support/
+    about: Setup, App Hub, data deletion, and common questions.
+  - name: Deltum privacy policy
+    url: https://anderson-hyl.github.io/deltum-site/privacy/
+    about: What stays on your device and what goes to third parties.
+  - name: Deltum terms of use
+    url: https://anderson-hyl.github.io/deltum-site/terms/
+    about: License, acceptable use, and the AI-output disclaimer.
